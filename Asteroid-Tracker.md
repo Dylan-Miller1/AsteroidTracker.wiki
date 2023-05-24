@@ -2,7 +2,7 @@ Asteroid Tracker is an automated system built using AWS services and NASA's API 
 
 ![Asteroid Tracker Flow Chart](https://github.com/DM1ller/AsteroidTracker/assets/134555676/7a495e08-5484-473c-a94d-7f1306137343)
 
-## NASA's Asteroids NeoWs (Near Earth Object Web Service)
+## What is NASA's Asteroids NeoWs (Near Earth Object Web Service)?
 
 Asteroids - NeoWs is a RESTful web service that provides comprehensive information on near-Earth asteroids. With NeoWs, users can easily search for asteroids based on their closest approach date to Earth, look up specific asteroids using NASA JPL small body IDs, and explore the vast dataset of asteroid information.
 
