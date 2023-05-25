@@ -1,6 +1,6 @@
 # Asteroid Tracker
 
-Asteroid Tracker is an automated system built using AWS services and NASA's Asteroid -NeoWs API to provide real-time data retrieval, storage, and visualization of asteroid information. This project leverages AWS Lambda, DynamoDB, S3, API Gateway, and EventBridge to create a seamless experience for tracking and monitoring asteroids, while a HTML page dynamically populates a table with the latest asteroid data.
+Asteroid Tracker is an automated system built using AWS services and NASA's Asteroid - NeoWs API to provide real-time data retrieval, storage, and visualization of asteroid information. This project leverages AWS Lambda, DynamoDB, S3, API Gateway, and EventBridge to create a seamless experience for tracking and monitoring asteroids, while a HTML page dynamically populates a table with the latest asteroid data.
 
 ## What is NASA's Asteroids NeoWs (Near Earth Object Web Service)?
 
