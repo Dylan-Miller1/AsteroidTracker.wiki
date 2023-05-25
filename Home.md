@@ -16,8 +16,8 @@ For more information on this open API visit: [https://api.nasa.gov/](https://api
 * **AWS Lambda:** Used to develop Python functions responsible for retrieving data from NASA's NeoWs API, storing it in DynamoDB, and handling API requests.
 * **DynamoDB:** Served as a NoSQL database for storing asteroid information fetched from the NeoWs API, ensuring efficient data management and retrieval.
 * **Amazon EventBridge:** Scheduled Lambda function invocation to automate regular updates of asteroid data in DynamoDB, maintaining up-to-date information.
-* **Amazon S3:** Hosted the HTML page used to display the asteroid data.
 * **Amazon API Gateway:** Created an API endpoint to facilitate communication between the HTML page and the Lambda functions, enabling seamless retrieval of asteroid data.
+* **Amazon S3:** Hosted the HTML page used to display the asteroid data.
 * **Boto3:** Utilized the Boto3 library in the Python Lambda functions to interact with AWS services, such as DynamoDB, for data scanning, retrieval, and manipulation.
 
 ## Project Goal
