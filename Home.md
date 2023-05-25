@@ -9,7 +9,7 @@ Asteroids - NeoWs is a RESTful web service that provides comprehensive informati
 For more information on this open API visit: [https://api.nasa.gov/](https://api.nasa.gov/)
 
 ## AWS Services Used In This Project
-![Asteroid Tracker Flow Chart](https://github.com/DM1ller/AsteroidTracker/assets/134555676/7a495e08-5484-473c-a94d-7f1306137343)
+![Asteroid Tracker Flow Chart](https://github.com/DM1ller/AsteroidTracker/assets/134555676/622571b6-da74-4f15-993f-91a9d5d563e8)
 
 * **AWS Lambda:** Used to develop Python functions responsible for retrieving data from NASA's NeoWs API, storing it in DynamoDB, and handling API requests.
 * **DynamoDB:** Served as a NoSQL database for storing asteroid information fetched from the NeoWs API, ensuring efficient data management and retrieval.
