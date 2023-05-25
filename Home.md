@@ -18,7 +18,7 @@ For more information on this open API visit: [https://api.nasa.gov/](https://api
 * **Amazon EventBridge:** Scheduled Lambda function invocation to automate regular updates of asteroid data in DynamoDB, maintaining up-to-date information.
 * **Amazon API Gateway:** Created an API endpoint to facilitate communication between the HTML page and the Lambda functions, enabling seamless retrieval of asteroid data.
 * **Amazon S3:** Hosted the HTML page used to display the asteroid data.
-* **Boto3:** Utilized the Boto3 library in the Python Lambda functions to interact with AWS services, such as DynamoDB, for data scanning, retrieval, and manipulation.
+* **Boto3:** Utilized the Boto3 library in the Python Lambda functions to interact with AWS services, such as DynamoDB, for data scanning, retrieval and manipulation.
 
 ## Project Goal
 
